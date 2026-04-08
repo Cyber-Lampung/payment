@@ -1,11 +1,11 @@
 import type { Request, Response, NextFunction } from "express";
-import { Token } from "../utils/token.utils";
+import { Token } from "../utils/token.utils.js";
 
 const tokenUtils = new Token();
 
 declare module "express-serve-static-core" {
   interface Request {
-    userId?: string;
+    userId?: number;
   }
 }
 
@@ -25,7 +25,7 @@ export async function isLoginValidation(
   // validasi expired cookie
   const verifikasiCookie = await tokenUtils.validasiTokenExpired(token);
 
-  const userId = verifikasiCookie.data?.userId as string;
+  const userId = verifikasiCookie.data?.userId as number;
 
   if (verifikasiCookie.success) {
     return res
