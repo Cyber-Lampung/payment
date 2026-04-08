@@ -5,16 +5,16 @@ import { createServer } from "http";
 import { config } from "dotenv";
 import cookieParser from "cookie-parser";
 import type { Request, Response } from "express";
-import rateLimit from "express-rate-limit";
+// import rateLimit from "express-rate-limit";
 config();
 
 // config limit
-const limit = rateLimit({
-  windowMs: 15 * 60 * 1000, // 15 menit
-  max: 30, // 30 hit per 15 menit
-  legacyHeaders: true,
-  message: "to many request",
-});
+// const limit = rateLimit({
+//   windowMs: 15 * 60 * 1000, // 15 menit
+//   max: 30, // 30 hit per 15 menit
+//   legacyHeaders: true,
+//   message: "to many request",
+// });
 
 const app = express();
 app.use(express.json());
@@ -27,7 +27,7 @@ app.use(
   }),
 );
 app.use(cookieParser());
-app.use(limit);
+// app.use(limit);
 
 app.get("/api/v1/healt", (req: Request, res: Response) => {
   return res
