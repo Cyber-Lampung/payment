@@ -1,5 +1,5 @@
-import { ApiResponse } from "../types/custom.types";
-import { Token } from "../utils/token.utils";
+import type { ApiResponse } from "../types/custom.types.js";
+import { Token } from "../utils/token.utils.js";
 
 const users = [
   {

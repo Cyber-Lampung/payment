@@ -36,9 +36,9 @@ app.get("/api/v1/healt", (req: Request, res: Response) => {
 });
 
 // routes
-import { HandlingError } from "./utils/CustomError.utils";
-import auth from "./router/auth.route";
-import payment from "./router/payment.route";
+import { HandlingError } from "./utils/CustomError.utils.js";
+import auth from "./router/auth.route.js";
+import payment from "./router/payment.route.js";
 
 app.use("/api/v1", auth);
 app.use("/api/v1/payment", payment);

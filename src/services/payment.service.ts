@@ -1,4 +1,4 @@
-import { Token } from "../utils/token.utils";
+import { Token } from "../utils/token.utils.js";
 
 const token = new Token();
 

@@ -1,6 +1,6 @@
 import Router from "express";
-import { PaymentGateway } from "../controllers/payment.controller";
-import { isLoginValidation } from "../middlewares/isLgin.middle";
+import { PaymentGateway } from "../controllers/payment.controller.js";
+import { isLoginValidation } from "../middlewares/isLgin.middle.js";
 
 const router = Router();
 

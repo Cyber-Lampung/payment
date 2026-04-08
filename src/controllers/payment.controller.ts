@@ -1,5 +1,5 @@
 import type { Request, Response, NextFunction } from "express";
-import { PaymentGatewayService } from "../services/payment.service";
+import { PaymentGatewayService } from "../services/payment.service.js";
 
 const payment = new PaymentGatewayService();
 
